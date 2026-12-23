@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Populus Ludi — Think ahead</title>
-<meta name="description" content="Six original board games and puzzles by Luis Fernando Marcelino, born in Brazil. Play Esparta and Travessia free in your browser.">
+<meta name="description" content="27 free strategy and logic games: seven original games by Luis Fernando Marcelino, born in Brazil, and twenty historical games. Android app with no ads; Esparta and Travessia playable in your browser.">
 <meta property="og:title" content="Populus Ludi — Think ahead">
-<meta property="og:description" content="Six original board games and puzzles, born in Brazil. Play Esparta and Travessia free in your browser.">
+<meta property="og:description" content="27 free strategy and logic games, no ads: seven original games born in Brazil and twenty historical games.">
 <meta property="og:image" content="img/collezione.png">
 <meta property="og:type" content="website">
 <link rel="icon" href="img/collezione.png">
@@ -78,6 +78,14 @@ a.game:hover { border-color: var(--walnut); }
 a { color: var(--walnut); }
 footer { color: var(--muted); font-size: .85rem; text-align: center; border-top: 1px solid var(--line); padding-top: 14px; }
 footer a { color: inherit; }
+h3.sub { margin: 6px 0 0; font-size: .95rem; font-weight: 700; color: var(--muted); }
+.chip.itch { border-color: #fa5c5c; color: #c93e3e; }
+.playbtn { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-radius: 16px; background: var(--walnut); color: #fffaf2; text-decoration: none; box-shadow: 0 10px 22px -14px var(--shadow); }
+.playbtn:hover { filter: brightness(1.08); }
+.playbtn svg { width: 34px; height: 34px; flex: none; }
+.playbtn b { display: block; font-size: 1.15rem; }
+.playbtn span { font-size: .9rem; opacity: .9; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .playbtn { color: #1a1815; } }
 </style>
 </head>
 <body>
@@ -89,6 +97,11 @@ footer a { color: inherit; }
   </header>
 
   <p class="intro" data-i18n="intro"></p>
+
+  <a class="playbtn" href="https://play.google.com/store/apps/details?id=io.github.populusludi.app">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6L21 13c.5-.3.5-.9 0-1.2L4.9 2c-.4-.2-.9.1-.9.6Z"/></svg>
+    <div><b data-i18n="play"></b><span data-i18n="play.sub"></span></div>
+  </a>
 
   <section class="shelf">
     <h2 class="sec" data-i18n="sec.trailer"></h2>
@@ -113,37 +126,168 @@ footer a { color: inherit; }
   </section>
 
   <section class="shelf soon">
-    <h2 class="sec" data-i18n="sec.app"></h2>
-    <p class="note" data-i18n="app.note"></p>
+    <h2 class="sec" data-i18n="sec.authorg"></h2>
+    <p class="note" data-i18n="all.note"></p>
+    <h3 class="sub" data-i18n="sec.board"></h3>
     <ul class="games">
+      <li><a class="game" href="https://fernando-marcelino.itch.io/esparta">
+        <img src="img/esparta.png" alt="" loading="lazy">
+        <div><h3>Esparta</h3><p data-i18n="esparta.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p2cpu"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
       <li><div class="game">
-        <img src="img/metamorphose.png" alt="">
+        <img src="img/metamorphose.png" alt="" loading="lazy">
         <div><h3>Metamorphose</h3><p data-i18n="meta.d"></p>
           <div class="meta"><span class="chip" data-i18n="p2cpu"></span></div></div>
       </div></li>
       <li><div class="game">
-        <img src="img/tres.png" alt="">
+        <img src="img/tres.png" alt="" loading="lazy">
         <div><h3>Delta</h3><p data-i18n="tres.d"></p>
           <div class="meta"><span class="chip" data-i18n="p3cpu"></span></div></div>
       </div></li>
       <li><div class="game">
-        <img src="img/giro.png" alt="">
+        <img src="img/giro.png" alt="" loading="lazy">
         <div><h3>Giro</h3><p data-i18n="giro.d"></p>
           <div class="meta"><span class="chip" data-i18n="p24cpu"></span></div></div>
       </div></li>
+    </ul>
+    <h3 class="sub" data-i18n="sec.puzzle"></h3>
+    <ul class="games">
       <li><div class="game">
-        <img src="img/ire.png" alt="">
+        <img src="img/ire.png" alt="" loading="lazy">
         <div><h3>Ire</h3><p data-i18n="ire.d"></p>
           <div class="meta"><span class="chip" data-i18n="p1"></span></div></div>
       </div></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/travessia">
+        <img src="img/transporte.png" alt="" loading="lazy">
+        <div><h3>Travessia</h3><p data-i18n="transporte.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p12coop"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/senha">
+        <img src="img/senhatri.png" alt="" loading="lazy">
+        <div><h3>Senha</h3><p data-i18n="senhatri.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p1"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+    </ul>
+  </section>
+
+  <section class="shelf soon">
+    <h2 class="sec" data-i18n="sec.hist"></h2>
+    <p class="note" data-i18n="hist.note"></p>
+    <h3 class="sub" data-i18n="sec.board"></h3>
+    <ul class="games">
+      <li><a class="game" href="https://fernando-marcelino.itch.io/nim">
+        <img src="img/nim.png" alt="" loading="lazy">
+        <div><h3>Nim</h3><p data-i18n="nim.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p2cpu"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/trappola">
+        <img src="img/trappola.png" alt="" loading="lazy">
+        <div><h3>Trappola</h3><p data-i18n="trappola.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p2cpu"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/fanorona">
+        <img src="img/fanorona.png" alt="" loading="lazy">
+        <div><h3>Fanorona</h3><p data-i18n="fanorona.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p2cpu"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/shisima">
+        <img src="img/shisima.png" alt="" loading="lazy">
+        <div><h3>Shisima</h3><p data-i18n="shisima.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p2cpu"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/hex">
+        <img src="img/hex.png" alt="" loading="lazy">
+        <div><h3>Hex</h3><p data-i18n="hex.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p2cpu"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/reversi">
+        <img src="img/othello.png" alt="" loading="lazy">
+        <div><h3 data-i18n="othello.n"></h3><p data-i18n="othello.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p2cpu"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/mancala">
+        <img src="img/mancala.png" alt="" loading="lazy">
+        <div><h3 data-i18n="mancala.n"></h3><p data-i18n="mancala.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p2cpu"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/yote">
+        <img src="img/yote.png" alt="" loading="lazy">
+        <div><h3 data-i18n="yote.n"></h3><p data-i18n="yote.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p2cpu"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+    </ul>
+    <h3 class="sub" data-i18n="sec.puzzle"></h3>
+    <ul class="games">
+      <li><a class="game" href="https://fernando-marcelino.itch.io/senha-4-cores">
+        <img src="img/senha.png" alt="" loading="lazy">
+        <div><h3>Senha 4 Cores</h3><p data-i18n="senha.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p12cpu"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/pentalfa">
+        <img src="img/pentalfa.png" alt="" loading="lazy">
+        <div><h3>Pentalfa</h3><p data-i18n="pentalfa.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p1"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/hexagon">
+        <img src="img/hexagon.png" alt="" loading="lazy">
+        <div><h3>Hexagon</h3><p data-i18n="hexagon.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p1"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/escape">
+        <img src="img/escape.png" alt="" loading="lazy">
+        <div><h3>Escape</h3><p data-i18n="escape.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p1"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/magic-square">
+        <img src="img/quadratomagico.png" alt="" loading="lazy">
+        <div><h3 data-i18n="quadratomagico.n"></h3><p data-i18n="quadratomagico.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p1"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/peg-solitaire">
+        <img src="img/resta1.png" alt="" loading="lazy">
+        <div><h3 data-i18n="resta1.n"></h3><p data-i18n="resta1.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p1"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/pentominoes">
+        <img src="img/pentamini.png" alt="" loading="lazy">
+        <div><h3 data-i18n="pentamini.n"></h3><p data-i18n="pentamini.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p1"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/tangram">
+        <img src="img/tangram.png" alt="" loading="lazy">
+        <div><h3 data-i18n="tangram.n"></h3><p data-i18n="tangram.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p1"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/mosaic">
+        <img src="img/mosaico.png" alt="" loading="lazy">
+        <div><h3 data-i18n="mosaico.n"></h3><p data-i18n="mosaico.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p1"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/crossing-the-river">
+        <img src="img/fiume.png" alt="" loading="lazy">
+        <div><h3 data-i18n="fiume.n"></h3><p data-i18n="fiume.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p1"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/lucas-puzzle">
+        <img src="img/lucas.png" alt="" loading="lazy">
+        <div><h3 data-i18n="lucas.n"></h3><p data-i18n="lucas.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p1"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
+      <li><a class="game" href="https://fernando-marcelino.itch.io/tower-of-hanoi">
+        <img src="img/hanoi.png" alt="" loading="lazy">
+        <div><h3 data-i18n="hanoi.n"></h3><p data-i18n="hanoi.d"></p>
+          <div class="meta"><span class="chip" data-i18n="p1"></span><span class="chip itch">itch.io</span></div></div>
+      </a></li>
     </ul>
   </section>
 
   <section class="shelf about">
-    <h2 class="sec" data-i18n="sec.author"></h2>
+    <h2 class="sec" data-i18n="sec.about"></h2>
     <p data-i18n="author"></p>
     <ul class="links">
-      <li><a href="https://fernando-marcelino.itch.io/esparta" data-i18n="itch"></a></li>
+      <li><a href="https://play.google.com/store/apps/details?id=io.github.populusludi.app">Google Play</a></li>
+      <li><a href="https://fernando-marcelino.itch.io/" data-i18n="itch"></a></li>
       <li><a href="privacy.html" data-i18n="privacy"></a></li>
     </ul>
   </section>
@@ -154,68 +298,7 @@ footer a { color: inherit; }
 <script>
 (() => {
   const LANGS = { it: ['it', 'Italiano'], pt: ['pt-BR', 'Português'], en: ['en', 'English'], es: ['es', 'Español'] };
-  const D = {
-    it: { lang: 'Lingua', 'sec.trailer': 'Il trailer di Esparta', 'trailer.play': 'Guarda il trailer di Esparta', 'trailer.note': 'Il video è su YouTube e si carica solo quando premi play.',
-      intro: 'Sei giochi d’autore nati in Brasile, quattro giochi da tavolo e due rompicapi, per allenare la mente. Due si giocano qui, gratis, nel browser.',
-      'sec.play': 'Gioca ora nel browser', free: 'Gratis', 'sec.app': 'In arrivo nell’app',
-      'app.note': 'Tutti e sei i giochi, con il computer come avversario, arriveranno nell’app Populus Ludi per Android.',
-      'sec.author': 'L’autore',
-      author: 'I giochi sono di Luis Fernando Marcelino, che li ha ideati in Brasile. Esparta è nato in legno; Giro è stato finalista al Premio Archimede nel 2008.',
-      itch: 'Esparta su itch.io: lascia un commento', privacy: 'Privacy',
-      'esparta.d': 'Spartani e Iloti: corri verso la punta avversaria o cattura tutte le sue biglie.',
-      'ire.d': 'Solitario logico sul tabellone esagonale: togli tutti i bersagli e cattura l’altra Ire.',
-      'meta.d': 'Bruchi a rombo che si girano e cambiano direzione. Il loro retro è segreto.',
-      'tres.d': 'Per tre giocatori: si muove e si cattura come nella dama, e i pezzi che formano triangoli arrivano più lontano.',
-      'giro.d': 'Dadi neutri su una griglia 6×6: accerchiali e girali da X a O, poi a vuoto, poi fuori. Chi ne cattura di più vince.',
-      'transporte.d': 'Il problema di Lucas sull’esagono: chiari e scuri si scambiano di posto, una mossa a testa.',
-      p1: '1 giocatore', p2cpu: '2 giocatori o contro il computer', p3cpu: '3 giocatori o contro il computer',
-      p24cpu: '2–4 giocatori o contro il computer', p12coop: '1 o 2 giocatori, cooperativo' },
-    pt: { lang: 'Idioma', 'sec.trailer': 'O trailer de Esparta', 'trailer.play': 'Assista ao trailer de Esparta', 'trailer.note': 'O vídeo está no YouTube e só carrega quando você aperta o play.',
-      intro: 'Seis jogos autorais nascidos no Brasil, quatro jogos de tabuleiro e dois quebra-cabeças, para treinar a mente. Dois se jogam aqui, de graça, no navegador.',
-      'sec.play': 'Jogue agora no navegador', free: 'Grátis', 'sec.app': 'Em breve no app',
-      'app.note': 'Os seis jogos, com o computador como adversário, vão chegar no app Populus Ludi para Android.',
-      'sec.author': 'O autor',
-      author: 'Os jogos são de Luis Fernando Marcelino, que os criou no Brasil. Esparta nasceu em madeira; Giro foi finalista do Prêmio Archimede em 2008.',
-      itch: 'Esparta no itch.io: deixe um comentário', privacy: 'Privacidade',
-      'esparta.d': 'Espartanos e Hilotas: corra até a ponta adversária ou capture todas as bolinhas dele.',
-      'ire.d': 'Paciência lógica no tabuleiro hexagonal: tire todos os alvos e capture a outra Ire.',
-      'meta.d': 'Lagartas em losango que viram e mudam de direção. O verso delas é secreto.',
-      'tres.d': 'Para três jogadores: move-se e captura-se como nas damas, e as peças que formam triângulos chegam mais longe.',
-      'giro.d': 'Dados neutros numa grade 6×6: cerque-os e vire-os de X para O, depois vazio, depois fora. Quem capturar mais vence.',
-      'transporte.d': 'O problema de Lucas no hexágono: claras e escuras trocam de lugar, um movimento de cada vez.',
-      p1: '1 jogador', p2cpu: '2 jogadores ou contra o computador', p3cpu: '3 jogadores ou contra o computador',
-      p24cpu: '2–4 jogadores ou contra o computador', p12coop: '1 ou 2 jogadores, cooperativo' },
-    en: { lang: 'Language', 'sec.trailer': 'The Esparta trailer', 'trailer.play': 'Watch the Esparta trailer', 'trailer.note': 'The video is on YouTube and loads only when you press play.',
-      intro: 'Six original games born in Brazil, four board games and two puzzles, to train the mind. Two of them you can play here, free, in your browser.',
-      'sec.play': 'Play now in your browser', free: 'Free', 'sec.app': 'Coming in the app',
-      'app.note': 'All six games, with the computer as an opponent, are coming to the Populus Ludi app for Android.',
-      'sec.author': 'The author',
-      author: 'The games are by Luis Fernando Marcelino, who designed them in Brazil. Esparta was first made in wood; Giro was a finalist of the Archimede Prize in 2008.',
-      itch: 'Esparta on itch.io: leave a comment', privacy: 'Privacy',
-      'esparta.d': 'Spartans and Helots: race to the enemy tip or capture all of their marbles.',
-      'ire.d': 'A logic solitaire on a hexagonal board: clear every target, then capture the other Ire.',
-      'meta.d': 'Rhombus caterpillars that flip over and change direction. Their backs are secret.',
-      'tres.d': 'For three players: move and capture as in draughts, and pieces that form triangles reach farther.',
-      'giro.d': 'Neutral dice on a 6×6 grid: surround them and turn them from X to O, then blank, then out. Most captures wins.',
-      'transporte.d': 'Lucas’s problem on a hexagon: light and dark pieces swap places, one move each in turn.',
-      p1: '1 player', p2cpu: '2 players or against the computer', p3cpu: '3 players or against the computer',
-      p24cpu: '2–4 players or against the computer', p12coop: '1 or 2 players, cooperative' },
-    es: { lang: 'Idioma', 'sec.trailer': 'El tráiler de Esparta', 'trailer.play': 'Mira el tráiler de Esparta', 'trailer.note': 'El vídeo está en YouTube y solo se carga cuando pulsas play.',
-      intro: 'Seis juegos de autor nacidos en Brasil, cuatro juegos de mesa y dos rompecabezas, para entrenar la mente. Dos se juegan aquí, gratis, en el navegador.',
-      'sec.play': 'Juega ahora en el navegador', free: 'Gratis', 'sec.app': 'Próximamente en la app',
-      'app.note': 'Los seis juegos, con la computadora como rival, llegarán a la app Populus Ludi para Android.',
-      'sec.author': 'El autor',
-      author: 'Los juegos son de Luis Fernando Marcelino, que los creó en Brasil. Esparta nació en madera; Giro fue finalista del Premio Archimede en 2008.',
-      itch: 'Esparta en itch.io: deja un comentario', privacy: 'Privacidad',
-      'esparta.d': 'Espartanos e Ilotas: corre hacia la punta rival o captura todas sus canicas.',
-      'ire.d': 'Solitario lógico en el tablero hexagonal: quita todos los blancos y captura la otra Ire.',
-      'meta.d': 'Orugas en rombo que se voltean y cambian de dirección. Su reverso es secreto.',
-      'tres.d': 'Para tres jugadores: se mueve y se captura como en las damas, y las piezas que forman triángulos llegan más lejos.',
-      'giro.d': 'Dados neutros en una cuadrícula de 6×6: rodéalos y gíralos de X a O, luego a vacío, luego fuera. Gana quien capture más.',
-      'transporte.d': 'El problema de Lucas en el hexágono: claras y oscuras cambian de lugar, un movimiento cada uno.',
-      p1: '1 jugador', p2cpu: '2 jugadores o contra la computadora', p3cpu: '3 jugadores o contra la computadora',
-      p24cpu: '2–4 jugadores o contra la computadora', p12coop: '1 o 2 jugadores, cooperativo' },
-  };
+  const D = {"it":{"sec.hist":"Giochi storici","hist.note":"Giochi della tradizione o di altri autori: non sono di Luis Fernando Marcelino.","sec.board":"Giochi da tavolo","sec.puzzle":"Rompicapi","esparta.d":"Spartani e Iloti: corri verso la punta avversaria o cattura tutte le sue biglie.","p2cpu":"2 giocatori o contro il computer","meta.d":"Bruchi a rombo che si girano e cambiano direzione. Il loro retro è segreto.","tres.d":"Per tre giocatori: si muove e si cattura come nella dama, e i pezzi che formano triangoli arrivano più lontano.","p3cpu":"3 giocatori o contro il computer","giro.d":"Dadi neutri su una griglia 6×6: accerchiali e girali da X a O, poi a vuoto, poi fuori. Chi ne cattura di più vince.","p24cpu":"2–4 giocatori o contro il computer","ire.d":"Solitario logico sul tabellone esagonale: togli tutti i bersagli e cattura l’altra Ire.","p1":"1 giocatore","transporte.d":"Il problema di Lucas sull’esagono: chiari e scuri si scambiano di posto, una mossa a testa.","p12coop":"1 o 2 giocatori, cooperativo","senhatri.d":"Diciotto triangoli: marroni o bianchi, alti o bassi, con o senza buco. Ricomponi il quadrato senza che due pezzi vicini abbiano più di una caratteristica in comune.","nim.d":"Il triangolo di 15 pioli: togline quanti vuoi da una fila, purché vicini. Chi toglie l’ultimo perde.","trappola.d":"Tre soldati contro un ufficiale: i soldati vanno solo avanti, l’ufficiale deve sfuggire e arrivare alla loro punta.","fanorona.d":"Dal Madagascar: si cattura avvicinandosi o allontanandosi da una fila di pezzi, anche più volte di seguito.","shisima.d":"Dal Kenya: tre pezzi a testa su nove punti. Vince chi li allinea passando per il centro.","hex.d":"Di Piet Hein e John Nash: collega i tuoi due lati del rombo con una catena di pietre. Non esiste patta.","othello.d":"Chiudi in linea retta le pedine dell’avversario per girarle del tuo colore. Vince chi ne ha di più quando la tavola è piena.","othello.n":"Reversi","mancala.d":"Il gioco africano della semina: semina i semi buca per buca, cattura quelli di fronte e riempi la tua oasi.","mancala.n":"Mancala","yote.d":"Dall’Africa occidentale: posa o sposta i tuoi 12 pezzi e prendi saltando. Dopo ogni presa ne togli un altro.","yote.n":"Yoté","senha.d":"Diciotto pezzi in quattro colori nella base quadrata, senza che due dello stesso colore si tocchino. Da soli o in due.","p12cpu":"1 o 2 giocatori o contro il computer","pentalfa.d":"La stella a cinque punte: conta tre fori in linea e metti i nove pezzi, lasciandone libero uno solo.","hexagon.d":"Sette esagoni con i numeri da 0 a 5: girali finché tutti i lati che si toccano hanno lo stesso numero.","escape.d":"Il classico rompicapo a blocchi scorrevoli: fai uscire il quadrato grande spostando gli altri pezzi.","quadratomagico.d":"Metti i numeri nella griglia perché ogni riga, colonna e diagonale dia la stessa somma: 15 nel 3 × 3, 34 nel 4 × 4.","quadratomagico.n":"Quadrato Magico","resta1.d":"Il solitario a pioli: salta un piolo alla volta e toglilo, finché ne resta uno solo. Tavola a croce o francese.","resta1.n":"Resta 1","pentamini.d":"Dodici pezzi di cinque quadretti: sistemali tutti nel rettangolo 6 × 10 o in altre figure, senza lasciare buchi.","pentamini.n":"Pentamini","tangram.d":"Sette pezzi che fanno un quadrato: ricomponi case, animali e oggetti dalla sola sagoma, senza le divisioni.","tangram.n":"Tangram","mosaico.d":"Quadrati, rombi e triangoli: riempi tutto il riquadro con un disegno simmetrico, come nei mosaici della tradizione islamica.","mosaico.n":"Mosaico","fiume.d":"Due problemi dall’Africa: porta oltre il fiume il leopardo, la capra e le foglie, oppure tre coppie gelose, con una barca piccola.","fiume.n":"Attraversare il fiume","lucas.d":"Pezzi chiari e scuri in fila: scambiali di posto andando solo avanti, di una o due buche, scavalcando quelli dell’altro colore.","lucas.n":"Problema di Lucas","hanoi.d":"Sposta tutta la torre su un’altra asta, un disco alla volta, senza mai mettere un disco grande sopra uno piccolo.","hanoi.n":"Torre di Hanoi","lang":"Lingua","intro":"Ventisette giochi di strategia e logica, tutti gratuiti e senza pubblicità: sette giochi d’autore nati in Brasile e venti giochi storici da tutto il mondo. Sono tutti nell’app per Android; Esparta e Travessia si giocano anche qui, nel browser.","play":"Scarica gratis su Google Play","play.sub":"27 giochi · gratis · senza pubblicità","sec.trailer":"Il trailer di Esparta","trailer.play":"Guarda il trailer di Esparta","trailer.note":"Il video è su YouTube e si carica solo quando premi play.","sec.play":"Gioca ora nel browser","free":"Gratis","sec.all":"Tutti i giochi dell’app","all.note":"Tutti e 27 si giocano nell’app Populus Ludi, anche contro il computer. Quelli con l’etichetta itch.io si possono provare anche nel browser.","sec.authorg":"Giochi d’autore","sec.about":"L’autore","author":"I giochi d’autore sono di Luis Fernando Marcelino, che li ha ideati in Brasile. Esparta è nato in legno; Giro è stato finalista al Premio Archimede nel 2008.","itch":"Tutti i giochi su itch.io","privacy":"Privacy"},"pt":{"sec.hist":"Jogos históricos","hist.note":"Jogos da tradição ou de outros autores: não são de autoria de Luis Fernando Marcelino.","sec.board":"Jogos de tabuleiro","sec.puzzle":"Quebra-cabeças","esparta.d":"Espartanos e Hilotas: corra até a ponta adversária ou capture todas as bolinhas dele.","p2cpu":"2 jogadores ou contra o computador","meta.d":"Lagartas em losango que viram e mudam de direção. O verso delas é secreto.","tres.d":"Para três jogadores: move-se e captura-se como nas damas, e as peças que formam triângulos chegam mais longe.","p3cpu":"3 jogadores ou contra o computador","giro.d":"Dados neutros numa grade 6×6: cerque-os e vire-os de X para O, depois vazio, depois fora. Quem capturar mais vence.","p24cpu":"2–4 jogadores ou contra o computador","ire.d":"Paciência lógica no tabuleiro hexagonal: tire todos os alvos e capture a outra Ire.","p1":"1 jogador","transporte.d":"O problema de Lucas no hexágono: claras e escuras trocam de lugar, um movimento de cada vez.","p12coop":"1 ou 2 jogadores, cooperativo","senhatri.d":"Dezoito triângulos: marrons ou brancos, altos ou baixos, com ou sem furo. Recomponha o quadrado sem que duas peças vizinhas tenham mais de uma característica em comum.","nim.d":"O triângulo de 15 peças: retire quantas quiser de uma linha, desde que lado a lado. Quem retirar a última perde.","trappola.d":"A antiga Cilada: três soldados contra um oficial. Os soldados só avançam; o oficial precisa escapar e chegar à ponta deles.","fanorona.d":"De Madagascar: captura-se aproximando-se ou afastando-se de uma fila de peças, até várias vezes seguidas.","shisima.d":"Do Quênia: três peças para cada um em nove pontos. Vence quem as alinha passando pelo centro.","hex.d":"De Piet Hein e John Nash: ligue os seus dois lados do losango com uma cadeia de pedras. Não há empate.","othello.d":"Cerque em linha reta as peças do adversário para virá-las para a sua cor. Vence quem tiver mais quando o tabuleiro estiver cheio.","othello.n":"Reversi","mancala.d":"O jogo africano da semeadura: semeie casa por casa, capture as sementes da frente e encha o seu oásis.","mancala.n":"Mancala","yote.d":"Da África Ocidental: coloque ou mova as suas 12 peças e capture pulando. Depois de cada captura, retire mais uma.","yote.n":"Yoté","senha.d":"Dezoito peças de quatro cores na base quadrada, sem que duas da mesma cor se toquem. Sozinho ou a dois.","p12cpu":"1 ou 2 jogadores ou contra o computador","pentalfa.d":"A estrela de cinco pontas: conte três casas em linha e coloque as nove peças, deixando só uma livre.","hexagon.d":"Sete hexágonos com os números de 0 a 5: gire-os até que todos os lados que se tocam tenham o mesmo número.","escape.d":"O clássico quebra-cabeça de blocos deslizantes: tire o quadrado grande movendo as outras peças.","quadratomagico.d":"Coloque os números na grade para que cada linha, coluna e diagonal dê a mesma soma: 15 no 3 × 3, 34 no 4 × 4.","quadratomagico.n":"Quadrado Mágico","resta1.d":"O solitário de pinos: pule um pino de cada vez e retire-o, até sobrar só um. Tabuleiro em cruz ou francês.","resta1.n":"Resta 1","pentamini.d":"Doze peças de cinco quadradinhos: encaixe todas no retângulo 6 × 10 ou em outras figuras, sem deixar buracos.","pentamini.n":"Pentaminós","tangram.d":"Sete peças que formam um quadrado: recomponha casas, animais e objetos só pela silhueta, sem as divisões.","tangram.n":"Tangram","mosaico.d":"Quadrados, losangos e triângulos: preencha toda a moldura com um desenho simétrico, como nos mosaicos da tradição islâmica.","mosaico.n":"Mosaico","fiume.d":"Dois problemas da África: atravesse o rio com o leopardo, o bode e as folhas, ou com três casais ciumentos, num barco pequeno.","fiume.n":"Cruzar o Rio","lucas.d":"Peças claras e escuras em fila: inverta a posição andando só para a frente, uma ou duas casas, pulando as da outra cor.","lucas.n":"Problema de Lucas","hanoi.d":"Transfira a torre inteira para outro ponteiro, um disco de cada vez, sem nunca pôr um disco grande sobre um menor.","hanoi.n":"Torre de Hanói","lang":"Idioma","intro":"Vinte e sete jogos de estratégia e lógica, todos gratuitos e sem anúncios: sete jogos autorais nascidos no Brasil e vinte jogos históricos do mundo todo. Estão todos no app para Android; Esparta e Travessia também se jogam aqui, no navegador.","play":"Baixe grátis no Google Play","play.sub":"27 jogos · grátis · sem anúncios","sec.trailer":"O trailer de Esparta","trailer.play":"Assista ao trailer de Esparta","trailer.note":"O vídeo está no YouTube e só carrega quando você aperta o play.","sec.play":"Jogue agora no navegador","free":"Grátis","sec.all":"Todos os jogos do app","all.note":"Os 27 se jogam no app Populus Ludi, também contra o computador. Os que têm a etiqueta itch.io também podem ser jogados no navegador.","sec.authorg":"Jogos autorais","sec.about":"O autor","author":"Os jogos autorais são de Luis Fernando Marcelino, que os criou no Brasil. Esparta nasceu em madeira; Giro foi finalista do Prêmio Archimede em 2008.","itch":"Todos os jogos no itch.io","privacy":"Privacidade"},"en":{"sec.hist":"Historical games","hist.note":"Traditional games or games by other authors: not designed by Luis Fernando Marcelino.","sec.board":"Board games","sec.puzzle":"Puzzles","esparta.d":"Spartans and Helots: race to the enemy tip or capture all of their marbles.","p2cpu":"2 players or against the computer","meta.d":"Rhombus caterpillars that flip over and change direction. Their backs are secret.","tres.d":"For three players: move and capture as in draughts, and pieces that form triangles reach farther.","p3cpu":"3 players or against the computer","giro.d":"Neutral dice on a 6×6 grid: surround them and turn them from X to O, then blank, then out. Most captures wins.","p24cpu":"2–4 players or against the computer","ire.d":"A logic solitaire on a hexagonal board: clear every target, then capture the other Ire.","p1":"1 player","transporte.d":"Lucas’s problem on a hexagon: light and dark pieces swap places, one move each in turn.","p12coop":"1 or 2 players, cooperative","senhatri.d":"Eighteen triangles: brown or white, tall or short, with or without a hole. Rebuild the square so that no two neighbours share more than one feature.","nim.d":"The triangle of 15 pegs: take as many as you like from one row, as long as they sit together. Whoever takes the last one loses.","trappola.d":"Three soldiers against one officer: soldiers only move forward, the officer must slip past and reach their corner.","fanorona.d":"From Madagascar: capture by moving towards or away from a line of pieces, even several times in a row.","shisima.d":"From Kenya: three pieces each on nine points. Line them up through the centre to win.","hex.d":"By Piet Hein and John Nash: link your two sides of the rhombus with a chain of stones. No draws.","othello.d":"Trap your opponent’s discs in a straight line to flip them to your colour. Whoever has more when the board is full wins.","othello.n":"Reversi","mancala.d":"The African sowing game: sow seeds pit by pit, capture the ones opposite and fill your store.","mancala.n":"Mancala","yote.d":"From West Africa: place or move your 12 pieces and capture by jumping. After every capture you remove one more.","yote.n":"Yoté","senha.d":"Eighteen pieces in four colours in a square base, and no two of the same colour may touch. Solo or for two.","p12cpu":"1 or 2 players or against the computer","pentalfa.d":"The five-pointed star: count three holes in a line and place the nine pieces, leaving only one free.","hexagon.d":"Seven hexagons numbered 0 to 5: turn them until every pair of touching sides shows the same number.","escape.d":"The classic sliding-block puzzle: slide the other pieces to let the big square out.","quadratomagico.d":"Place the numbers so that every row, column and diagonal has the same sum: 15 in the 3 × 3, 34 in the 4 × 4.","quadratomagico.n":"Magic Square","resta1.d":"Jump one peg at a time and remove it, until only one is left. Cross-shaped or French board.","resta1.n":"Peg Solitaire","pentamini.d":"Twelve pieces of five squares: fit them all into the 6 × 10 rectangle or other shapes, leaving no gaps.","pentamini.n":"Pentominoes","tangram.d":"Seven pieces that make a square: rebuild houses, animals and objects from the silhouette alone, with no dividing lines.","tangram.n":"Tangram","mosaico.d":"Squares, rhombi and triangles: fill the whole frame with a symmetric design, as in traditional Islamic mosaics.","mosaico.n":"Mosaic","fiume.d":"Two puzzles from Africa: take the leopard, the goat and the leaves across the river, or three jealous couples, in a small boat.","fiume.n":"Crossing the River","lucas.d":"Light and dark pieces in a row: swap them by moving only forward, one or two holes, jumping over the other colour.","lucas.n":"Lucas’s Puzzle","hanoi.d":"Move the whole tower to another peg, one disc at a time, never putting a larger disc on a smaller one.","hanoi.n":"Tower of Hanoi","lang":"Language","intro":"Twenty-seven strategy and logic games, all free and with no ads: seven original games born in Brazil and twenty historical games from around the world. They are all in the Android app; Esparta and Travessia can also be played here, in your browser.","play":"Get it free on Google Play","play.sub":"27 games · free · no ads","sec.trailer":"The Esparta trailer","trailer.play":"Watch the Esparta trailer","trailer.note":"The video is on YouTube and loads only when you press play.","sec.play":"Play now in your browser","free":"Free","sec.all":"All the games in the app","all.note":"All 27 can be played in the Populus Ludi app, against the computer too. Those tagged itch.io can also be played in your browser.","sec.authorg":"Original games","sec.about":"The author","author":"The original games are by Luis Fernando Marcelino, who designed them in Brazil. Esparta was first made in wood; Giro was a finalist of the Archimede Prize in 2008.","itch":"All the games on itch.io","privacy":"Privacy"},"es":{"sec.hist":"Juegos históricos","hist.note":"Juegos de la tradición o de otros autores: no son de Luis Fernando Marcelino.","sec.board":"Juegos de mesa","sec.puzzle":"Rompecabezas","esparta.d":"Espartanos e Ilotas: corre hacia la punta rival o captura todas sus canicas.","p2cpu":"2 jugadores o contra la computadora","meta.d":"Orugas en rombo que se voltean y cambian de dirección. Su reverso es secreto.","tres.d":"Para tres jugadores: se mueve y se captura como en las damas, y las piezas que forman triángulos llegan más lejos.","p3cpu":"3 jugadores o contra la computadora","giro.d":"Dados neutros en una cuadrícula de 6×6: rodéalos y gíralos de X a O, luego a vacío, luego fuera. Gana quien capture más.","p24cpu":"2–4 jugadores o contra la computadora","ire.d":"Solitario lógico en el tablero hexagonal: quita todos los blancos y captura la otra Ire.","p1":"1 jugador","transporte.d":"El problema de Lucas en el hexágono: claras y oscuras cambian de lugar, un movimiento cada uno.","p12coop":"1 o 2 jugadores, cooperativo","senhatri.d":"Dieciocho triángulos: marrones o blancos, altos o bajos, con o sin agujero. Recompón el cuadrado sin que dos piezas vecinas tengan más de una característica en común.","nim.d":"El triángulo de 15 piezas: quita las que quieras de una fila, siempre que estén juntas. Quien quita la última pierde.","trappola.d":"Tres soldados contra un oficial: los soldados solo avanzan, el oficial debe escapar y llegar a su punta.","fanorona.d":"De Madagascar: se captura acercándose o alejándose de una fila de piezas, incluso varias veces seguidas.","shisima.d":"De Kenia: tres piezas cada uno en nueve puntos. Gana quien las alinea pasando por el centro.","hex.d":"De Piet Hein y John Nash: une tus dos lados del rombo con una cadena de piedras. No hay empate.","othello.d":"Encierra en línea recta las fichas del rival para darles la vuelta a tu color. Gana quien tiene más cuando el tablero está lleno.","othello.n":"Reversi","mancala.d":"El juego africano de la siembra: siembra hoyo por hoyo, captura las semillas de enfrente y llena tu oasis.","mancala.n":"Mancala","yote.d":"De África occidental: coloca o mueve tus 12 piezas y captura saltando. Tras cada captura quitas otra más.","yote.n":"Yoté","senha.d":"Dieciocho piezas de cuatro colores en la base cuadrada, sin que dos del mismo color se toquen. Solo o para dos.","p12cpu":"1 o 2 jugadores o contra la computadora","pentalfa.d":"La estrella de cinco puntas: cuenta tres agujeros en línea y coloca las nueve piezas, dejando solo uno libre.","hexagon.d":"Siete hexágonos con los números del 0 al 5: gíralos hasta que todos los lados que se tocan tengan el mismo número.","escape.d":"El clásico rompecabezas de bloques deslizantes: saca el cuadrado grande moviendo las demás piezas.","quadratomagico.d":"Coloca los números para que cada fila, columna y diagonal sume lo mismo: 15 en el 3 × 3, 34 en el 4 × 4.","quadratomagico.n":"Cuadrado Mágico","resta1.d":"El solitario de clavijas: salta una clavija cada vez y quítala, hasta que quede una sola. Tablero en cruz o francés.","resta1.n":"Solitario","pentamini.d":"Doce piezas de cinco cuadraditos: colócalas todas en el rectángulo 6 × 10 o en otras figuras, sin dejar huecos.","pentamini.n":"Pentominós","tangram.d":"Siete piezas que forman un cuadrado: recompón casas, animales y objetos solo por la silueta, sin las divisiones.","tangram.n":"Tangram","mosaico.d":"Cuadrados, rombos y triángulos: llena todo el marco con un dibujo simétrico, como en los mosaicos de la tradición islámica.","mosaico.n":"Mosaico","fiume.d":"Dos problemas de África: cruza el río con el leopardo, la cabra y las hojas, o con tres parejas celosas, en una barca pequeña.","fiume.n":"Cruzar el río","lucas.d":"Piezas claras y oscuras en fila: intercámbialas avanzando solo hacia delante, uno o dos agujeros, saltando las del otro color.","lucas.n":"Problema de Lucas","hanoi.d":"Traslada toda la torre a otra varilla, un disco cada vez, sin poner nunca un disco grande sobre uno más pequeño.","hanoi.n":"Torre de Hanói","lang":"Idioma","intro":"Veintisiete juegos de estrategia y lógica, todos gratuitos y sin anuncios: siete juegos de autor nacidos en Brasil y veinte juegos históricos de todo el mundo. Están todos en la app para Android; Esparta y Travessia también se juegan aquí, en el navegador.","play":"Descárgala gratis en Google Play","play.sub":"27 juegos · gratis · sin anuncios","sec.trailer":"El tráiler de Esparta","trailer.play":"Mira el tráiler de Esparta","trailer.note":"El vídeo está en YouTube y solo se carga cuando pulsas play.","sec.play":"Juega ahora en el navegador","free":"Gratis","sec.all":"Todos los juegos de la app","all.note":"Los 27 se juegan en la app Populus Ludi, también contra la computadora. Los que tienen la etiqueta itch.io también se pueden jugar en el navegador.","sec.authorg":"Juegos de autor","sec.about":"El autor","author":"Los juegos de autor son de Luis Fernando Marcelino, que los creó en Brasil. Esparta nació en madera; Giro fue finalista del Premio Archimede en 2008.","itch":"Todos los juegos en itch.io","privacy":"Privacidad"}};
   const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
   const put = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
   let lang = get('collezione.lingua');
@@ -227,17 +310,15 @@ footer a { color: inherit; }
     document.documentElement.lang = LANGS[lang][0];
     sel.value = lang;
   }
-  // La lingua scelta qui vale anche dentro i giochi, come nel menu dell'app
   function setLang(l) {
     lang = l;
     put('collezione.lingua', l);
-    ['esparta', 'transporte'].forEach(g => put(g + '.lingua', l));
+    ["esparta","transporte"].forEach(g => put(g + '.lingua', l));
     apply();
   }
   sel.replaceChildren(...Object.keys(LANGS).map(k => { const o = document.createElement('option'); o.value = k; o.lang = LANGS[k][0]; o.textContent = LANGS[k][1]; return o; }));
   sel.addEventListener('change', () => setLang(sel.value));
   apply();
-  // YouTube senza cookie, caricato solo al clic
   const tr = document.getElementById('trailer');
   tr.addEventListener('click', () => {
     const box = document.createElement('div');
